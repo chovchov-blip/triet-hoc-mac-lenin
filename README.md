@@ -11,7 +11,7 @@ Sau đó mở http://localhost:8000
 
 ## Deploy GitHub Pages
 1. Tạo repository mới trên GitHub.
-2. Upload toàn bộ nội dung thư mục này (giữ nguyên `data/questions.json`).
+2. Upload toàn bộ nội dung thư mục này (giữ nguyên `questions.json`).
 3. Vào Settings → Pages.
 4. Chọn Deploy from a branch → `main` → `/ (root)` → Save.
 5. Đợi GitHub build, website sẽ có địa chỉ `https://TEN-USERNAME.github.io/TEN-REPOSITORY/`.
