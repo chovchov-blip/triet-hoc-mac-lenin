@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Ôn thi Triết học Mác – Lênin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">T</div><div><b>Triết học</b><small>Ôn thi trắc nghiệm</small></div></div>
+      <div class="side-label">HỌC TẬP</div>
+      <button class="nav active" data-view="home"><span>⌂</span> Tổng quan</button>
+      <button class="nav" data-view="practice"><span>▤</span> Luyện tập</button>
+      <button class="nav" data-view="exam"><span>◷</span> Thi thử</button>
+      <button class="nav" data-view="bookmarks"><span>☆</span> Câu đã lưu</button>
+      <button class="nav" data-view="mistakes"><span>↻</span> Câu cần ôn lại</button>
+      <div class="side-bottom">
+        <div class="mini-progress"><div class="mini-row"><span>Tiến độ luyện tập</span><b id="sideProgress">0%</b></div><div class="progress"><i id="sideBar"></i></div></div>
+        <button class="nav" id="themeToggle"><span>◐</span> Đổi giao diện</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div><div class="eyebrow">KHÔNG GIAN ÔN TẬP</div><h1 id="pageTitle">Tổng quan</h1></div><div class="top-actions"><span class="status-dot"></span><span class="muted">Dữ liệu lưu trên thiết bị</span></div></header>
+      <section id="view" class="view"></section>
+      <footer>Ôn thi Triết học Mác – Lênin <span>•</span> Học chủ động, hiểu bản chất</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
